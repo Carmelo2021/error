@@ -1,0 +1,22 @@
+[
+  { "nombre": "Juan Pérez", "correo": "juan1@email.com", "location": { "type": "Point", "coordinates": [-75.5636, 6.2518] } },
+  { "nombre": "Ana López", "correo": "ana2@email.com", "location": { "type": "Point", "coordinates": [-75.5700, 6.2550] } },
+  { "nombre": "Carlos Gómez", "correo": "carlos3@email.com", "location": { "type": "Point", "coordinates": [-75.5740, 6.2480] } },
+  { "nombre": "María Ruiz", "correo": "maria4@email.com", "location": { "type": "Point", "coordinates": [-75.5600, 6.2600] } },
+  { "nombre": "Pedro Torres", "correo": "pedro5@email.com", "location": { "type": "Point", "coordinates": [-75.5800, 6.2450] } },
+  { "nombre": "Luisa Martínez", "correo": "luisa6@email.com", "location": { "type": "Point", "coordinates": [-75.5650, 6.2650] } },
+  { "nombre": "Jorge Ramírez", "correo": "jorge7@email.com", "location": { "type": "Point", "coordinates": [-75.5550, 6.2500] } },
+  { "nombre": "Sofía Herrera", "correo": "sofia8@email.com", "location": { "type": "Point", "coordinates": [-75.5750, 6.2700] } },
+  { "nombre": "Andrés Castro", "correo": "andres9@email.com", "location": { "type": "Point", "coordinates": [-75.5500, 6.2550] } },
+  { "nombre": "Valentina Salazar", "correo": "valentina10@email.com", "location": { "type": "Point", "coordinates": [-75.5600, 6.2400] } },
+  { "nombre": "Camilo Ríos", "correo": "camilo11@email.com", "location": { "type": "Point", "coordinates": [-75.5900, 6.2600] } },
+  { "nombre": "Laura Cárdenas", "correo": "laura12@email.com", "location": { "type": "Point", "coordinates": [-75.5800, 6.2550] } },
+  { "nombre": "Felipe Mejía", "correo": "felipe13@email.com", "location": { "type": "Point", "coordinates": [-75.5700, 6.2500] } },
+  { "nombre": "Daniela Zapata", "correo": "daniela14@email.com", "location": { "type": "Point", "coordinates": [-75.5550, 6.2650] } },
+  { "nombre": "Esteban Giraldo", "correo": "esteban15@email.com", "location": { "type": "Point", "coordinates": [-75.5650, 6.2450] } },
+  { "nombre": "Manuela Vélez", "correo": "manuela16@email.com", "location": { "type": "Point", "coordinates": [-75.5750, 6.2600] } },
+  { "nombre": "David Montoya", "correo": "david17@email.com", "location": { "type": "Point", "coordinates": [-75.5600, 6.2500] } },
+  { "nombre": "Isabela Restrepo", "correo": "isabela18@email.com", "location": { "type": "Point", "coordinates": [-75.5500, 6.2650] } },
+  { "nombre": "Tomás Valencia", "correo": "tomas19@email.com", "location": { "type": "Point", "coordinates": [-75.5850, 6.2550] } },
+  { "nombre": "Gabriela Quintero", "correo": "gabriela20@email.com", "location": { "type": "Point", "coordinates": [-75.5700, 6.2650] } }
+]

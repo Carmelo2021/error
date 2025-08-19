@@ -1,0 +1,5 @@
+body { font-family: Arial, sans-serif; }
+#side-panel { transition: all 0.3s; }
+#panel-content { padding: 20px; }
+button { margin: 5px 0; display: block; width: 100%; }
+input, textarea { width: 100%; margin-bottom: 10px; }
